@@ -1,0 +1,12 @@
+
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  template: `
+    <h1>Hello World!</h1>
+    <p>Welcome to my first Angular application.</p>
+  `
+})
+export class App {}
